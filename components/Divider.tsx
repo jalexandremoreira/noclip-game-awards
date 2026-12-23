@@ -20,47 +20,70 @@ export default function Divider({ children, isOpen, setIsOpen }: Props) {
       style={{
         cursor: 'pointer',
       }}
-      alignItems="center"
-      direction="row"
-      gap="20px"
       onClick={setIsOpen}
-      width="100%"
+      sx={{
+        alignItems: 'center',
+        flexDirection: 'row',
+        gap: '20px',
+        width: '100%',
+      }}
     >
       <Stack
-        alignItems="center"
-        direction="row"
-        flexWrap="nowrap"
-        gap="3px"
-        height="1px"
-        width={isOpen ? '100%' : 6}
         sx={{
+          alignItems: 'center',
+          flexDirection: 'row',
+          flexWrap: 'nowrap',
+          gap: '3px',
+          height: '1px',
           transition: 'width 400ms',
+          width: isOpen ? '100%' : 6,
         }}
       >
-        <Stack bgcolor="#fff" width="3px" height="1px" />
+        <Stack
+          sx={{
+            bgcolor: '#fff',
+            width: '3px',
+            height: '1px',
+          }}
+        />
 
-        <Stack bgcolor="#fff" height="1px" flex={1} />
+        <Stack
+          sx={{
+            bgcolor: '#fff',
+            height: '1px',
+            flex: 1,
+          }}
+        />
       </Stack>
 
       <Typography
-        color="#fff"
-        fontSize={isMobile ? '26px' : '35px'}
+        sx={{
+          color: '#fff',
+          fontSize: isMobile ? '26px' : '35px',
+        }}
         style={{ userSelect: 'none' }}
       >
         {children}
       </Typography>
 
-      <Stack direction="row" gap="3px" alignItems="center" width="100%">
+      <Stack
+        sx={{
+          alignItems: 'center',
+          flexDirection: 'row',
+          gap: '3px',
+          width: '100%',
+        }}
+      >
         <Box
-          bgcolor="#fff"
-          height="1px"
           sx={{
+            bgcolor: '#fff',
             display: 'inline-block',
+            height: '1px',
             width: '100%',
           }}
         />
 
-        <Stack bgcolor="#fff" width="3px" height="1px" />
+        <Stack sx={{ bgcolor: '#fff', width: '3px', height: '1px' }} />
       </Stack>
     </Stack>
   );
