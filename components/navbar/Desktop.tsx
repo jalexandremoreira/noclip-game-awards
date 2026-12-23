@@ -11,41 +11,49 @@ export default function NavbarDesktop() {
 
   return (
     <Stack
-      alignItems="center"
-      bgcolor="#1F0800"
-      className="prevent-select"
-      id="navbar"
-      justifyContent="center"
-      left={0}
-      paddingTop="30px"
-      paddingY="12px"
-      top={0}
-      width="100%"
-      zIndex={100}
+      sx={{
+        alignItems: 'center',
+        bgcolor: '#1F0800',
+        className: 'prevent-select',
+        id: 'navbar',
+        justifyContent: 'center',
+        left: 0,
+        paddingTop: '30px',
+        paddingY: '12px',
+        top: 0,
+        width: '100%',
+        zIndex: 100,
+      }}
     >
       <Box
-        alignItems="center"
-        display="flex"
-        flexDirection="row"
-        justifyContent="space-between"
-        gap="20%"
-        margin="auto"
-        maxWidth={maxWidthDesktop}
-        paddingX={paddingXDesktop}
-        width="100%"
+        sx={{
+          alignItems: 'center',
+          display: 'flex',
+          flexflexDirection: 'row',
+          justifyContent: 'space-between',
+          gap: '20%',
+          margin: 'auto',
+          maxWidth: maxWidthDesktop,
+          paddingX: paddingXDesktop,
+          width: '100%',
+        }}
       >
         <Stack
-          alignItems="center"
-          direction="row"
-          flex={1}
-          height="100%"
-          justifyContent="space-between"
+          sx={{
+            alignItems: 'center',
+            flexDirection: 'row',
+            flex: 1,
+            height: '100%',
+            justifyContent: 'space-between',
+          }}
         >
           <Stack
-            direction="row"
-            height="100%"
-            spacing="3px"
-            alignItems="center"
+            sx={{
+              flexDirection: 'row',
+              height: '100%',
+              spacing: '3px',
+              alignItems: 'center',
+            }}
           >
             <Image
               alt="noclip"
@@ -55,17 +63,22 @@ export default function NavbarDesktop() {
               width={106}
             />
 
-            <Typography color="white" fontSize="28px">
+            <Typography
+              sx={{
+                color: 'white',
+                fontSize: '28px',
+              }}
+            >
               game awards
             </Typography>
           </Stack>
 
           <Link href="https://noclippodcast.libsyn.com/" target="_blank">
             <Typography
-              color="primary.main"
-              fontSize="20px"
-              fontWeight="bold"
               sx={{
+                color: 'primary.main',
+                fontSize: '20px',
+                fontWeight: 'bold',
                 transition: 'opacity 0.2s ease',
                 '&:hover': { opacity: '80%' },
               }}

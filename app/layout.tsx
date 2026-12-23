@@ -26,12 +26,12 @@ export default function RootLayout({
       >
         <ThemeRegistry options={{ key: 'css' }}>
           <Stack
-            direction="column"
-            display="flex"
-            flex={1}
-            justifyContent="flex-start"
-            width="100%"
             sx={{
+              flexDirection: 'column',
+              display: 'flex',
+              flex: 1,
+              justifyContent: 'flex-start',
+              width: '100%',
               overflowY: 'auto',
             }}
           >

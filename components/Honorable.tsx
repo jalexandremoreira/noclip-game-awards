@@ -13,19 +13,30 @@ export default function Honorable({
   const fontSize = isMobile ? '18px' : '22px';
 
   return (
-    <Typography color="#fff" fontSize={fontSize}>
+    <Typography
+      sx={{
+        color: '#fff',
+        fontSize: fontSize,
+      }}
+    >
       Honorable mentions:&nbsp;
       {list.map(({ title, link }, index) => (
-        <Typography key={index} display="inline" component="span">
+        <Typography
+          sx={{
+            display: 'inline',
+            component: 'span',
+          }}
+          key={index}
+        >
           <Typography
-            color="primary.main"
-            component="span"
-            display="inline"
-            fontSize={fontSize}
-            fontWeight="bold"
             sx={{
-              transition: 'opacity 0.2s ease',
               '&:hover': { opacity: '80%' },
+              color: 'primary.main',
+              component: 'span',
+              display: 'inline',
+              fontSize: fontSize,
+              fontWeight: 'bold',
+              transition: 'opacity 0.2s ease',
             }}
           >
             <Link href={link} target="_blank">
@@ -34,10 +45,12 @@ export default function Honorable({
 
             {index !== list.length - 1 && (
               <Typography
-                color="#fff"
-                component="span"
-                display="inline"
-                fontSize={fontSize}
+                sx={{
+                  color: '#fff',
+                  component: 'span',
+                  display: 'inline',
+                  fontSize: fontSize,
+                }}
               >
                 ,&nbsp;
               </Typography>
