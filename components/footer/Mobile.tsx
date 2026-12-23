@@ -15,8 +15,16 @@ export default function NavbarDesktop() {
   };
 
   return (
-    <Stack alignItems="center" justifyContent="center" width="100%">
-      <Typography color="white" fontSize={fontSize} textAlign="center">
+    <Stack
+      sx={{
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: '100%',
+      }}
+    >
+      <Typography
+        sx={{ color: 'white', fontSize: fontSize, textAlign: 'center' }}
+      >
         These awards were given by the gentlemen at the&nbsp;
         <Typography sx={link} component="span">
           <Link href="https://twitter.com/noclipvideo" target="_blank">
@@ -26,12 +34,16 @@ export default function NavbarDesktop() {
         &nbsp;podcast.
       </Typography>
 
-      <Typography color="white" fontSize={fontSize} textAlign="center">
+      <Typography
+        sx={{ color: 'white', fontSize: fontSize, textAlign: 'center' }}
+      >
         I do not own the rights to any of this stuff, please don&apos;t sue me
         :)
       </Typography>
 
-      <Typography color="white" fontSize={fontSize} textAlign="center">
+      <Typography
+        sx={{ color: 'white', fontSize: fontSize, textAlign: 'center' }}
+      >
         noclip are:&nbsp;
         <Typography sx={link} component="span">
           <Link href="https://twitter.com/dannyodwyer" target="_blank">
@@ -50,15 +62,9 @@ export default function NavbarDesktop() {
             Frank Howley
           </Link>
         </Typography>
-        ,&nbsp;
-        <Typography sx={link} component="span">
-          <Link href="https://twitter.com/Guarascia" target="_blank">
-            Jesse Guarascia
-          </Link>
-        </Typography>
       </Typography>
 
-      <Typography color="white" fontSize={fontSize}>
+      <Typography sx={{ color: 'white', fontSize: fontSize }}>
         Made for fun by&nbsp;
         <Typography sx={link} component="span">
           <Link href="https://github.com/jalexandremoreira" target="_blank">

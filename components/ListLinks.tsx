@@ -12,7 +12,7 @@ export default function ListLinks({ links }: { links: string[] }) {
   const iconSize = isMobile ? 20 : 30;
 
   return (
-    <Stack direction="row" gap="10px">
+    <Stack sx={{ flexDirection: 'row', gap: '10px' }}>
       <Link href={links[0]} target="_blank">
         {links[0].includes('steampowered') ? (
           <svg

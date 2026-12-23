@@ -34,19 +34,23 @@ export default function Home() {
   if (!isMobile) {
     return (
       <Stack
-        alignItems="center"
-        height="100%"
-        justifyContent="center"
-        width="100%"
+        sx={{
+          alignItems: 'center',
+          height: '100%',
+          justifyContent: 'center',
+          width: '100%',
+        }}
       >
         <Stack
-          gap="50px"
-          height="100%"
-          maxWidth={maxWidthDesktop}
-          paddingTop={paddingTopDesktop}
-          paddingX={paddingXDesktop}
-          width="100%"
-          paddingBottom="50px"
+          sx={{
+            gap: '50px',
+            height: '100%',
+            maxWidth: maxWidthDesktop,
+            paddingBottom: '50px',
+            paddingTop: paddingTopDesktop,
+            paddingX: paddingXDesktop,
+            width: '100%',
+          }}
         >
           {/* TODO: create a wrapper that has a contained state */}
           <Divider
@@ -88,18 +92,22 @@ export default function Home() {
 
   return (
     <Stack
-      alignItems="center"
-      height="100%"
-      justifyContent="center"
-      width="100%"
+      sx={{
+        alignItems: 'center',
+        height: '100%',
+        justifyContent: 'center',
+        width: '100%',
+      }}
     >
       <Stack
-        gap="40px"
-        height="100%"
-        paddingTop={paddingTopMobile}
-        paddingX={paddingXMobile}
-        width="100%"
-        paddingBottom="20px"
+        sx={{
+          gap: '40px',
+          height: '100%',
+          paddingBottom: '20px',
+          paddingTop: paddingTopMobile,
+          paddingX: paddingXMobile,
+          width: '100%',
+        }}
       >
         <Divider
           isOpen={isOpen[2]}
