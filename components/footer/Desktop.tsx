@@ -51,12 +51,6 @@ export default function NavbarDesktop() {
             Frank Howley
           </Link>
         </Typography>
-        ,&nbsp;
-        <Typography sx={link} component="span">
-          <Link href="https://twitter.com/Guarascia" target="_blank">
-            Jesse Guarascia
-          </Link>
-        </Typography>
       </Typography>
 
       <Typography sx={{ color: 'white', fontSize: '18px' }}>
